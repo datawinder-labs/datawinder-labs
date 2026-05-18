@@ -1,0 +1,11 @@
+# Datawinder Labs
+
+> High-integrity data utilities and stateful monitoring sentinels optimized for the Agentic Economy and RAG pipelines.
+
+## Active Sentinels
+
+- [RSS Feed Monitor](https://apify.com/datawinder/rss-feed-monitor): Stateful RSS/Atom feed health and content drift auditor.
+- [Broken URL Monitor](https://apify.com/datawinder/broken-url-monitor): Stateful, sitemap-based URL monitoring and regression detection.
+- [Robots.txt Monitor](https://apify.com/datawinder/robots-txt-monitor): Versioned, diff-based robots.txt compliance and crawler safety tracking.
+- [Sitemap.xml Monitor](https://apify.com/datawinder/sitemap-xml-monitor): Diff-based sitemap tracking with mass-deletion guardrails.
+- [Sitemap Generator](https://apify.com/datawinder/sitemap-generator): High-speed, multi-format link discovery and sitemap merging engine.
